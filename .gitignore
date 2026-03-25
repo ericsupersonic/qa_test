@@ -1,0 +1,7 @@
+task_2/.venv/
+task_2/.pytest_cache/
+task_2/.ruff_cache
+task_2/allure_report_files
+task_2/allure-report
+task_2/allure-results
+__pycache__/
